@@ -19,7 +19,7 @@ st.set_page_config(
 )
 
 CSV_PATH = Path(__file__).with_name("survey_responses.csv")
-ADMIN_PASSCODE = "12345"
+ADMIN_PASSCODE = "2345"
 
 TEAM_MEMBERS = [
     "Abdul Wasay (Team Leader)",
